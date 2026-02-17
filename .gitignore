@@ -5,9 +5,11 @@ build/
 dist/
 wheels/
 *.egg-info
+.python-version
 
 # Virtual environments
 .venv
+venv/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
@@ -27,3 +29,12 @@ uv/
 pyproject.toml
 pyproject.lock.toml
 
+# codex files
+.codex/
+
+# specify 
+.specify/
+
+# Tests
+tests/
+.pytest_cache/
